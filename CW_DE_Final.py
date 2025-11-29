@@ -5,7 +5,7 @@ import math
 from collections import Counter
 import tkinter as tk
 
-
+#histogram class
 class HistogramApp:
 
     def __init__(self, traffic_data, date):
